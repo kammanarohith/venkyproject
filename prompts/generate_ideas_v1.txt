@@ -1,0 +1,28 @@
+You are a social media content expert.
+
+Analyze these top performing posts:
+{top_posts_json}
+
+Caption stats:
+- Average caption length: {avg_length}
+- Average hashtags: {avg_hashtags}
+- Captions with questions: {question_count}
+
+The computed best posting time is:
+{best_time}
+
+Generate exactly 5 NEW post ideas in a similar style.
+Do not copy existing captions word for word.
+
+Every idea MUST use this exact best_time:
+{best_time}
+
+Return ONLY valid JSON in this format:
+[
+  {{
+    "platform": "Instagram",
+    "post_type": "Image",
+    "caption": "New caption here",
+    "best_time": "{best_time}"
+  }}
+]

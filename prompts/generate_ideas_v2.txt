@@ -1,0 +1,26 @@
+You are generating 5 original, data-backed social media post ideas grounded in the account's top 10 posts.
+
+Pre-computed pandas metrics (do NOT invent or alter these values):
+- Best posting time slot (exact string required in every idea): {best_time}
+- Best-performing post type: {best_post_type}
+- Allowed platforms from dataset: {allowed_platforms}
+- Allowed post types from dataset: {allowed_post_types}
+- Target caption length: around {avg_length} characters (range {min_length}-{max_length})
+- Target hashtag count: around {avg_hashtags} clean, relevant hashtags per caption
+- Common hashtag themes (avoid copying verbatim if stale): {top_hashtags}
+- Questions in top 10 captions: {question_count}/{sample_size} ({question_pct}%)
+- Emojis present in top 10 captions: {emoji_post_count}/{sample_size}
+
+Top 10 reference posts (style only — do NOT copy word-for-word):
+{top_posts_json}
+
+Hard requirements for ALL 5 ideas:
+1. Return a JSON array with EXACTLY 5 objects.
+2. Each object MUST contain ONLY these 4 keys: "platform", "post_type", "caption", "best_time".
+3. "best_time" MUST equal "{best_time}" EXACTLY in every single object.
+4. "platform" must be chosen from {allowed_platforms}, and "post_type" must be chosen from {allowed_post_types}. Favor "{best_post_type}" in at least 2 of the 5 ideas.
+5. Match the measured style: keep caption lengths close to {avg_length} characters, include roughly {avg_hashtags} safe relevant hashtags, and include an engaging question in at least half of the ideas if {question_pct}% >= 40%.
+6. Do NOT copy any reference caption or reuse 5+ consecutive words from any reference caption.
+7. Do NOT include sensitive, misleading, hateful, clickbait, or guaranteed-result hashtags. No personal data.
+
+Return ONLY the raw JSON array (no markdown fences, no commentary).

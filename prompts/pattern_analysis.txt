@@ -1,0 +1,20 @@
+Summarize the caption patterns found in the top 10 performing social media posts using ONLY the pre-computed pandas metrics and caption excerpts below.
+
+Pre-computed metrics (computed by pandas — do NOT recalculate):
+- Average caption length: {avg_length} characters (range: {min_length} to {max_length})
+- Average hashtags per post: {avg_hashtags}
+- Top hashtags observed: {top_hashtags}
+- Captions containing a question: {question_count} of {sample_size} ({question_pct}%)
+- Captions using emojis: {emoji_post_count} of {sample_size}
+- Emoji-only captions: {emoji_only_count}
+- Best posting time slot: {best_time}
+- Top-performing post type: {best_post_type}
+
+Top posts (only required columns sent):
+{top_posts_json}
+
+Provide 3 concise bullet points explaining:
+1. What hook/structure pattern stands out (length, questions, calls-to-action).
+2. How hashtags and emojis are used in these winning posts.
+3. One concrete takeaway for writing the next batch of posts.
+Do not invent any new numbers beyond the metrics provided above.
